@@ -1,0 +1,62 @@
+[
+    {
+        "question": "How do I reset my password?",
+        "answer": "Use the Forgot Password option on the login page."
+    },
+    {
+        "question": "Is the internship certificate free?",
+        "answer": "The certificate fee depends on the internship plan."
+    },
+    {
+        "question": "How do I submit my project?",
+        "answer": "Upload your project to GitHub and submit the repository link."
+    },
+    {
+        "question": "Can I extend my internship deadline?",
+        "answer": "Contact the internship coordinator to request an extension."
+    },
+    {
+        "question": "How do I download my certificate?",
+        "answer": "Visit the certificate section of your dashboard."
+    },
+    {
+        "question": "How do I register for an internship?",
+        "answer": "Complete the registration form on the internship website."
+    },
+    {
+        "question": "What is the duration of the internship?",
+        "answer": "The duration depends on the selected internship program."
+    },
+    {
+        "question": "Can beginners apply for the internship?",
+        "answer": "Yes, beginners can apply for beginner-friendly programs."
+    },
+    {
+        "question": "How can I contact technical support?",
+        "answer": "Contact the support team through the help section."
+    },
+    {
+        "question": "Can I change my internship domain?",
+        "answer": "Contact the coordinator to request a domain change."
+    },
+    {
+        "question": "How do I track my task progress?",
+        "answer": "Check the task status in your internship dashboard."
+    },
+    {
+        "question": "Is the internship conducted online?",
+        "answer": "Virtual internship programs can be completed remotely."
+    },
+    {
+        "question": "What happens if I miss a submission deadline?",
+        "answer": "Contact the coordinator to discuss late submission options."
+    },
+    {
+        "question": "Are there any internship registration fees?",
+        "answer": "Registration fees depend on the selected program."
+    },
+    {
+        "question": "Will I receive feedback on my projects?",
+        "answer": "Project feedback may be provided by the assigned mentor."
+    }
+]
